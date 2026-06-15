@@ -1,5 +1,5 @@
 {
-  "name": "libs",
+  "name": "@TimeKode/libs",
   "version": "2.0.13",
   "description": "Open Whisper Systems' libsignal for Node.js",
   "main": "index.js",
